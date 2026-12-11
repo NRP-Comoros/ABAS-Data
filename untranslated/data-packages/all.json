@@ -3,8 +3,8 @@
   "title": "All indicators",
   "resources": [
     {
-      "path": "4-4-1/data.csv",
-      "name": "4-4-1",
+      "path": "ABAS1-9-1/data.csv",
+      "name": "ABAS1-9-1",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -50,7 +50,7 @@
           }
         ]
       },
-      "title": "Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill"
+      "title": "indicators.ABAS1-9-1-title"
     },
     {
       "path": "ABAS1-11-1/data.csv",
@@ -92,8 +92,8 @@
       "title": "Tourism direct GDP as a proportion of total GDP and in growth rate"
     },
     {
-      "path": "8-9-2/data.csv",
-      "name": "8-9-2",
+      "path": "ABAS1-11-2/data.csv",
+      "name": "ABAS1-11-2",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -128,11 +128,11 @@
           }
         ]
       },
-      "title": "Employed persons in the tourism industries"
+      "title": "indicators.ABAS1-11-2-title"
     },
     {
-      "path": "3-4-1/data.csv",
-      "name": "3-4-1",
+      "path": "ABAS2-3-1/data.csv",
+      "name": "ABAS2-3-1",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -190,7 +190,7 @@
           }
         ]
       },
-      "title": "Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease"
+      "title": "indicators.ABAS2-3-1-title"
     },
     {
       "path": "ABAS2-4-1/data.csv",
@@ -1029,28 +1029,6 @@
       "title": "indicators.ABAS1-1-1-title"
     },
     {
-      "path": "ABAS1-11-2/data.csv",
-      "name": "ABAS1-11-2",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "number"
-          },
-          {
-            "name": "Value",
-            "type": "number"
-          }
-        ]
-      },
-      "title": "indicators.ABAS1-11-2-title"
-    },
-    {
       "path": "ABAS4-1-1/data.csv",
       "name": "ABAS4-1-1",
       "profile": "tabular-data-resource",
@@ -1623,28 +1601,6 @@
       "title": "indicators.ABAS1-3-1-title"
     },
     {
-      "path": "ABAS2-3-1/data.csv",
-      "name": "ABAS2-3-1",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "number"
-          },
-          {
-            "name": "Value",
-            "type": "number"
-          }
-        ]
-      },
-      "title": "indicators.ABAS2-3-1-title"
-    },
-    {
       "path": "ABAS1-2-1/data.csv",
       "name": "ABAS1-2-1",
       "profile": "tabular-data-resource",
@@ -1841,28 +1797,6 @@
         ]
       },
       "title": "indicators.ABAS5-5-1-title"
-    },
-    {
-      "path": "ABAS1-9-1/data.csv",
-      "name": "ABAS1-9-1",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "number"
-          },
-          {
-            "name": "Value",
-            "type": "number"
-          }
-        ]
-      },
-      "title": "indicators.ABAS1-9-1-title"
     },
     {
       "path": "ABAS3-5-1/data.csv",

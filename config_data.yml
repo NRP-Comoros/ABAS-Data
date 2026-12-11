@@ -84,7 +84,10 @@ inputs:
     import_observation_attributes: false
     import_codes: true
     indicator_id_map:
-     ST_GDP_ZS : ABAS1-11-1
+      ST_GDP_ZS: ABAS1-11-1
+      ST_EMP_TRSMN: ABAS1-11-2
+      SE_ADT_ACTS: ABAS1-9-1
+      SH_DTH_NCOM: ABAS2-3-1
 
 
 #  the indicator configuration files for each indicator
